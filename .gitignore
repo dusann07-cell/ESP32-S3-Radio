@@ -1,0 +1,22 @@
+# PlatformIO build artifacts & IDE files
+.pio/
+.vscode/
+build_bin/
+*.bin
+*.elf
+*.map
+
+# Unused sample media/docs inside vendored ESP32-audioI2S library
+lib/ESP32-audioI2S/additional_info/
+lib/ESP32-audioI2S/examples/
+lib/ESP32-audioI2S/.github/
+lib/ESP32-audioI2S/.piopm
+
+# Local Wi-Fi credentials (do not commit!)
+include/secrets.h
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.bak
+*.tmp

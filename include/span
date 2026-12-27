@@ -1,0 +1,14 @@
+#pragma once
+#include <cstddef>
+// Tohle je falešný hlavičkový soubor <span> pro obešití chyby kompilace ve starém GCC 8.4
+namespace std {
+    template <typename T>
+    class span {
+        T*  m_ptr;
+        size_t m_size;
+    public:
+        span(T* ptr, size_t count) : m_ptr(ptr), m_size(count) {}
+        T* data() const noexcept { return m_ptr; }
+        size_t size() const noexcept { return m_size; }
+    };
+}
